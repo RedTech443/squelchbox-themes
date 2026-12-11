@@ -1,0 +1,213 @@
+{
+  "format": 1,
+  "id": "screamin-demon",
+  "name": "Screamin' Demon",
+  "author": "Screamin' Demon, Connecticut",
+  "version": "3.0",
+  "description": "Hellfire red and orange, lightning yellow, chrome letters. The Screamin' Demon on the mic, on the chopper, on the tower, at the base station and in the sky.",
+  "colors": {
+    "bg": "#070202",
+    "card": "rgba(24, 6, 4, 0.88)",
+    "card2": "rgba(36, 9, 6, 0.92)",
+    "line": "#4a1408",
+    "text": "#f6dccb",
+    "dim": "#a9705a",
+    "cyan": "#ff5a1f",
+    "cyanDim": "#5a1a08",
+    "amber": "#ffc21a",
+    "green": "#9be04a",
+    "red": "#ff2a1a",
+    "accent": "#e8321a",
+    "lcd": "#0a0302"
+  },
+  "topbar": "linear-gradient(180deg, #1c0503, #070101)",
+  "display": "linear-gradient(180deg, rgba(44, 8, 4, 0.94), rgba(10, 2, 1, 0.94))",
+  "freq": "#ff6a1a",
+  "freqGlow": "rgba(255, 80, 20, 0.75)",
+  "freqDim": "#4a1206",
+  "brand": "#ffc21a",
+  "primary": {
+    "bg": "#a8180c",
+    "border": "#ff5a1f",
+    "text": "#fff1e0"
+  },
+  "on": {
+    "bg": "#5a1206",
+    "border": "#ffc21a",
+    "text": "#fff3d6"
+  },
+  "callsign": {
+    "fill": "linear-gradient(180deg, #ffffff 0%, #e9edf2 30%, #9aa3ad 52%, #f4f6f8 58%, #b9c0c8 80%, #6f7780 100%)",
+    "stroke": "#c8120a",
+    "glow": "rgba(255, 90, 20, 0.6)"
+  },
+  "meters": {
+    "face0": "#2a0806",
+    "face1": "#0a0202",
+    "rim": "#6a1a0a",
+    "tick": "#ffd9b0",
+    "hi": "#ff5a1f",
+    "label": "#a8604a",
+    "hub": "#3a0c06",
+    "specBg": "#070101",
+    "line": "#ffb03a",
+    "barBg": "#2a0806",
+    "label2": "#c07a5a",
+    "glowRGB": "255,90,30"
+  },
+  "waterfall": {
+    "name": "Hellfire",
+    "stops": [
+      [
+        0,
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      [
+        1,
+        [
+          30,
+          4,
+          2
+        ]
+      ],
+      [
+        3,
+        [
+          80,
+          10,
+          4
+        ]
+      ],
+      [
+        5,
+        [
+          150,
+          20,
+          8
+        ]
+      ],
+      [
+        7,
+        [
+          220,
+          60,
+          10
+        ]
+      ],
+      [
+        9,
+        [
+          255,
+          150,
+          20
+        ]
+      ],
+      [
+        29,
+        [
+          255,
+          220,
+          60
+        ]
+      ],
+      [
+        49,
+        [
+          255,
+          255,
+          170
+        ]
+      ],
+      [
+        69,
+        [
+          150,
+          200,
+          255
+        ]
+      ]
+    ]
+  },
+  "images": {
+    "icon": "demon-icon.png",
+    "logo": "demon-badge.jpg",
+    "header": "demon-header.png",
+    "background": "demon-art-5.jpg"
+  },
+  "backgroundDim": 0.5,
+  "css": "body.theme-custom .topbar { border-bottom: 2px solid #ff3a12; box-shadow: 0 2px 18px rgba(255, 60, 20, 0.35); }\nbody.theme-custom .card { box-shadow: 0 0 0 1px #3a0e06, 0 6px 22px rgba(0, 0, 0, 0.6); }\nbody.theme-custom h3 { color: #ffc21a; letter-spacing: 2px; text-transform: uppercase; }\nbody.theme-custom #brandName { font-family: Impact, 'Arial Black', sans-serif; letter-spacing: 2px; text-shadow: 0 0 10px rgba(255, 90, 20, 0.6); }\nbody.theme-custom .vz-panel { background: rgba(14, 3, 2, 0.94); border-left: 2px solid #ff3a12; }\nbody.theme-custom #hdrImg { max-height: 46px; filter: drop-shadow(0 0 8px rgba(255, 80, 20, 0.55)); }\nbody.theme-custom .brandicon { border-radius: 50%; box-shadow: 0 0 8px rgba(255, 70, 20, 0.7); }",
+  "gallery": {
+    "pictures": [
+      {
+        "file": "demon-art-2.jpg",
+        "title": "Hell on wheels"
+      },
+      {
+        "file": "demon-art-3.jpg",
+        "title": "Tower strike"
+      },
+      {
+        "file": "demon-art-1.jpg",
+        "title": "On the mic"
+      },
+      {
+        "file": "demon-art-4.jpg",
+        "title": "Base station"
+      },
+      {
+        "file": "demon-art-5.jpg",
+        "title": "Demon sky"
+      }
+    ],
+    "bar": [
+      [
+        0,
+        [
+          255,
+          40,
+          10
+        ]
+      ],
+      [
+        0.3,
+        [
+          255,
+          110,
+          20
+        ]
+      ],
+      [
+        0.55,
+        [
+          255,
+          200,
+          40
+        ]
+      ],
+      [
+        0.8,
+        [
+          255,
+          240,
+          170
+        ]
+      ],
+      [
+        1,
+        [
+          120,
+          180,
+          255
+        ]
+      ]
+    ],
+    "style": "neon",
+    "dim": 20,
+    "look": "dark"
+  },
+  "title": "Screamin' Demon"
+}
